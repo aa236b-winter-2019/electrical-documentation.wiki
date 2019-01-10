@@ -13,6 +13,7 @@
 * Radio - 70 cm Band @ 500 mW
 * Charging and programming interface
 * Power and data [UART] interface to payload
+* GPS
 
 #####  Sides A:
 * Solar panels
