@@ -3,7 +3,8 @@
 * 4 Battery Cell Holder
 * Solar Battery Charging Circuit
 * Battery Current & Voltage Sensing
-* 3.3V and 5V Volltage Regulators 
+* 3.3V Voltage Regulator >1A
+* 5V Voltage Regulators >1A 
 * ARM MicroController
 * 3-Axis Gyro
 * 3-Axis magnetometer
