@@ -1,8 +1,11 @@
 Motherboard:
-1. The spacecraft motherboard shall conform to the mechanical specifications in the
-PC/104 Specification v2.6.
-2. Materials used shall be compliant with the outgassing specifications in the CubeSat
-Design Specification rev. 13.
+1. The spacecraft motherboard shall conform to the mechanical specifications in the PC/104 Specification v2.6.
+1a. Can be of two bus types, 8-bit and 16-bit (PC and PC/AT, respectively).
+1b. Each have two bus options.
+1c. Key locations.
+2. Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13.
+2a. CubeSats Materials shall have a Total Mass Loss (TML) <= 1.0%
+2b. CubeSat materials shall have a Collected Volatile Condensable Material (CVCM) <= 0.1%
 3. The spacecraft motherboard shall have connectors for six solar panels.
 4. The spacecraft motherboard shall accommodate four 18650 battery cells in throughhole
 or surface-mount battery holders.
