@@ -1,4 +1,4 @@
-Motherboard:
+# Motherboard Requirements:
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
@@ -18,20 +18,20 @@ Motherboard:
 | MB-14 | The spacecraft motherboard shall include externally accessible ports for charging and programming. | |
 | MB-15 | The spacecraft motherboard shall provide power and data interfaces to the payload. | |
 
-Solar Panels:
+# Solar Panel Requirements:
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
 | SP-1 | Solar panels shall be mounted to all six external faces of the spacecraft. | |
 | SP-2 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | |
-| SP-3 | Each solar panel shall have an open-circuit voltage of at least 8.4 volts. | |
-| SP-4 | Each solar panel shall provide a peak power of at least 1 Watt. | |
-| SP-5 | Each solar panel shall include bypass and reverse-protection diodes. | |
-| SP-6 | Each solar panel shall include a magnetic torque coil. | |
-| SP-7 | Solar panels shall include burn wires and tie-downs for antenna deployment. | |
-| SP-8 | At least one solar panel shall include a GPS patch antenna. | |
+| SP-3 | Each solar panel shall have an open-circuit voltage of at least 8.4 volts. | The open-circuit voltage of each solar panel will be measured at panel's output port. This requirement is satisfied if the measured open-circuit voltage is equal to or greater than 8.4 volts when the panel is illuminated by the sun or similar sun simulating light source. |
+| SP-4 | Each solar panel shall provide a peak power of at least 1 Watt. | The peak power output of each solar panel will be measured at the panel's output port. This requirement is satisfied if the measured peak power output is equal to or greater than 1 Watt when the panel is illuminated by the sun or similar sun simulating light source. |
+| SP-5 | Each solar panel shall include bypass and reverse-protection diodes. | The final solar panels will be inspected to verify that all panels include bypass and reverse-protection diodes. |
+| SP-6 | Each solar panel shall include a magnetic torque coil. | The final solar panels will be inspected to verify that all panels include a magnetic torque coils. |
+| SP-7 | Solar panels shall include burn wires and tie-downs for antenna deployment. | The final solar panels will be inspected to verify that there is at least one burn wire and tie-down point for each antenna element. |
+| SP-8 | At least one solar panel shall include a GPS patch antenna. | The final solar panels will be inspected to verify that at least one panel includes a GPS receiver. |
 
-Antenna:
+# Antenna Requirements:
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
