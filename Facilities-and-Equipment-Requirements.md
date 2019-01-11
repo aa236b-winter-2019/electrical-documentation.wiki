@@ -16,7 +16,7 @@
 * Spectrum Analyzer
 * Signal Generator
 
-All of this is found in Lab64 except the VNA
+All of these are available in Lab64 except the VNA
 
 
 
