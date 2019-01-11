@@ -1,0 +1,22 @@
+## Facilities
+* ReX Lab: Storage
+* Lab64: Assembly, Testing, and Validation 
+
+## Equipment 
+### Assembly
+* Reflow Oven
+* Soldering Iron
+* Microscope
+
+### Testing and Validation
+* Digital Multimeter
+* Oscilloscope
+* Power Supply
+* Vector network Analyzer (VNA)
+* Spectrum Analyzer
+* Signal Generator
+
+All of this is found in Lab64 except the VNA
+
+
+
