@@ -2,6 +2,9 @@
 * ReX Lab: Storage
 * Lab64: Assembly, Testing, and Validation 
 
+## Software
+* [Eagle](https://www.autodesk.com/education/free-software/eagle)
+
 ## Equipment 
 ### Assembly
 * Reflow Oven
