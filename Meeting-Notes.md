@@ -9,10 +9,10 @@
 2.3)Satellite health and control will downlink through TT+C radio (SDR doesn't worry about it)
    
 3) For class on Monday  
-3.1) Verification requirements  
-3.2) Interfaces  
-3.3) Largest risks  
-3.4) Equipment  
-3.5) Update projects board with responsibilities and schedule
+3.1) Verification requirements - Tane  
+3.2) Interfaces - Dom  
+3.3) Largest risks - Matt  
+3.4) Equipment - Damian  
+3.5) Update projects board with responsibilities and schedule - Andrew
 ***
 
