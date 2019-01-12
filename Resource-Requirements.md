@@ -4,6 +4,7 @@
 
 ## Software
 * [Eagle](https://www.autodesk.com/education/free-software/eagle)
+* [GNURadio](https://wiki.gnuradio.org/index.php/InstallingGR)
 
 ## Equipment 
 ### Assembly
