@@ -11,6 +11,7 @@
 * Reflow Oven <sup>1</sup>
 * Soldering Iron <sup>1</sup>
 * Microscope <sup>1</sup>
+* Hand Tools <sup>1</sup>
 
 ### Testing and Validation
 * Digital Multimeter<sup>1</sup>
