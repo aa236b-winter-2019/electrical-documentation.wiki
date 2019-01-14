@@ -22,8 +22,8 @@
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
-| SP-1 | Solar panels shall be mounted to all six external faces of the spacecraft. | |
-| SP-2 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | |
+| SP-1 | Solar panels shall be mounted to all six external faces of the spacecraft. | The final solar panels will be inspected to verify that they can be mounted to all six external faces of the CubeSat. |
+| SP-2 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | The final solar panels will be inspected to verify that all materials they contain comply with the specifications listed in CubeSat Design Specification rev. 13 section 3.1.8. |
 | SP-3 | Each solar panel shall have an open-circuit voltage of at least 8.4 volts. | The open-circuit voltage of each solar panel will be measured at panel's output port. This requirement is satisfied if the measured open-circuit voltage is equal to or greater than 8.4 volts when the panel is illuminated by the sun or similar sun simulating light source. |
 | SP-4 | Each solar panel shall provide a peak power of at least 1 Watt. | The peak power output of each solar panel will be measured at the panel's output port. This requirement is satisfied if the measured peak power output is equal to or greater than 1 Watt when the panel is illuminated by the sun or similar sun simulating light source. |
 | SP-5 | Each solar panel shall include bypass and reverse-protection diodes. | The final solar panels will be inspected to verify that all panels include bypass and reverse-protection diodes. |
@@ -35,7 +35,7 @@
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
-| ANT-1 | The antenna system shall accommodate both the T&C radio and the payload radio with matched 50 ohm connections. | |
+| ANT-1 | The antenna system shall accommodate both the T&C radio and the payload radio with matched 50 Ω connections. | The final antenna system shall be inspected to ensure it has ports for connecting both the T&C and payload radios. The inputs to the antenna system will be tested to ensure they provide 50 Ω ± 10% loads within the frequency range of operation. |
 | ANT-2 | The antenna system shall conform to the mechanical specifications in the CubeSat Design Specification rev. 13 in its launch configuration. | |
 | ANT-3 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | |
 | ANT-4 | The antenna system shall be deployed using a burn wire and tie down arrangement. | |
