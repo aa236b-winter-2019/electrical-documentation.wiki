@@ -2,7 +2,7 @@
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
-| MB-1 | The spacecraft motherboard shall conform to the mechanical specifications in the PC/104 Specification v2.6. | The final motherboard will be inspected to ensure it satisfies all specifications listed in PC/104 Specification v2.6 section 2. |
+| MB-1 | The spacecraft motherboard shall conform to the mechanical specifications in the PC/104 Specification v2.6. | The final motherboard will be inspected to verify it satisfies all specifications listed in PC/104 Specification v2.6 section 2. |
 | MB-2 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | The final motherboard will be inspected to verify that all materials it contains comply with the specifications listed in CubeSat Design Specification rev. 13 section 3.1.8. |
 | MB-3 | The spacecraft motherboard shall have connectors for six solar panels. | The final motherboard shall be inspected to verify that it includes connectors for six solar panels. |
 | MB-4 | The spacecraft motherboard shall accommodate four 18650 battery cells in through-hole or surface-mount battery holders. | The final motherboard shall be inspected to verify that it includes either a through-hole or surface-mount battery holder for at least four 18650 battery cells. |
@@ -28,15 +28,15 @@
 | SP-4 | Each solar panel shall provide a peak power of at least 1 Watt. | The peak power output of each solar panel will be measured at the panel's output port. This requirement is satisfied if the measured peak power output is equal to or greater than 1 Watt when the panel is illuminated by the sun or similar sun simulating light source. |
 | SP-5 | Each solar panel shall include bypass and reverse-protection diodes. | The final solar panels will be inspected to verify that all panels include bypass and reverse-protection diodes. |
 | SP-6 | Each solar panel shall include a magnetic torque coil. | The final solar panels will be inspected to verify that all panels include a magnetic torque coils. |
-| SP-7 | Solar panels shall include burn wires and tie-downs for antenna deployment. | The final solar panels will be inspected to verify that there is at least one burn wire and tie-down point for each antenna element. |
-| SP-8 | At least one solar panel shall include a GPS patch antenna. | The final solar panels will be inspected to verify that at least one panel includes a GPS receiver. |
+| SP-7 | Solar panels shall include burn wires and tie-downs for antenna deployment. | The final solar panels will be inspected to verify that there are sufficient burn wires and tie-down points to stow all antenna elements in launch configuration. |
+| SP-8 | At least one solar panel shall include a GPS patch antenna. | The final solar panels will be inspected to verify that at least one panel includes a GPS patch antenna. |
 
 # Antenna Requirements:
 
 | Designation | Requirement | Verification |
 | --- | --- | --- |
 | ANT-1 | The antenna system shall accommodate both the T&C radio and the payload radio with matched 50 Ω connections. | The final antenna system shall be inspected to ensure it has ports for connecting both the T&C and payload radios. The inputs to the antenna system will be tested to ensure they provide 50 Ω ± 10% loads within the frequency range of operation. |
-| ANT-2 | The antenna system shall conform to the mechanical specifications in the CubeSat Design Specification rev. 13 in its launch configuration. | The final antenna system will be inspected to ensure it satisfies all specifications listed in CubeSat Design Specification rev. 13 while in its launch configuration. |
+| ANT-2 | The antenna system shall conform to the mechanical specifications in the CubeSat Design Specification rev. 13 in its launch configuration. | The final antenna system will be inspected to ensure it satisfies all mechanical specifications listed in CubeSat Design Specification rev. 13 while in its launch configuration. |
 | ANT-3 | Materials used shall be compliant with the outgassing specifications in the CubeSat Design Specification rev. 13. | The final antenna system will be inspected to verify that all materials it contains comply with the specifications listed in CubeSat Design Specification rev. 13 section 3.1.8. |
 | ANT-4 | The antenna system shall be deployed using a burn-wire and tie-down arrangement. | The final antenna system shall be tested to verify all antennas can be fully deployed from launch configuration using a burn-wire and tie-down arrangement. |
 | ANT-5 | The antenna system shall have an isotropic gain pattern. | The antenna system will be inspected to verify that all antennas have an isotropic gain pattern according to antenna design theory. |
