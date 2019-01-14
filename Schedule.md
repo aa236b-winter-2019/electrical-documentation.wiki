@@ -1,0 +1,36 @@
+# Schedule
+
+## Schedule
+
+### Week 1
+* Discuss electrical requirements
+* Establish milestones with techniques for success verification
+
+### Week 2
+* Outline required resources for task completion   
+* Identify major hardware components required to meet design specifications
+* Develop a power budget given power consumption and generation of each major hardware component  
+* Familiarise with KickSat circuit design, noting circuit  elements that can be reused 
+
+### Week 3 
+* Begin electrical schematic design for motherboard and side panels 
+* Test solar panels to identify best performance and sort 
+
+### Week 4 
+* Complete Schematic design for side panels and begin PCB layout 
+* Continue Schematic deign for motherboard
+* Collaborate with software team to develop test modules for side panel board and mother boards  
+
+## Major Risks to Schedule
+
+* Fault discovery in first PCB edition, requiring a second to be prepared and manufactured.
+* Longer than expected component lead times, delaying PCB population and testing.
+* Longer than expected PCB manufacture time, delaying PCB population and testing.
+* Change in electrical hardware requirements necessitating a major design revision.
+
+## Risk mitigation techniques
+
+* Work with the software team to create test modules prior to the PCB manufacture to allow for quick testing and fault diagnosis.
+* Settle on major hardware components early on and place early orders, allowing plenty of time for these to arrive before PCB population.
+* Budget permitting, use local PCB manufacturers to ease communication and allow for rapid prototyping.
+* Work closely with the payload, software and mechanical sub-system teams, collaborating often and ensuring the design of these sub-systems are fully understood. 
