@@ -7,7 +7,7 @@
 1. Compute Module 3 (Tx, Rx)
 * Will need to receive GPS data from Compute Module 3 for telemetry? Software can decide, but GPS will feed to Compute Module 3 and only has one Tx line.
 2. ADCS Sensors (Rx, Power) - Coarse Sun Sensors most likely?
-3. Magnetotorquers (Tx, Rx?, Power?) - Will they be activated by switches? Depends on power draw and whether ARM can supply.
+3. Magnetotorquers (Tx, Power?) - Will they be activated by switches? Depends on power draw and whether ARM can supply.
 4. Burn wires (Tx) - Could monitor current out through port, when current drops the wire has been cut.
 5. TT&C (Tx, Rx)
 6. Memory (read/write to Compute Module 3)
