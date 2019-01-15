@@ -5,9 +5,9 @@
 ### Week 1
 * Discuss electrical requirements
 * Establish milestones with techniques for success verification
+* Outline required resources for task completion 
 
-### Week 2
-* Outline required resources for task completion   
+### Week 2  
 * Identify major hardware components required to meet design specifications
 * Develop a power budget given power consumption and generation of each major hardware component  
 * Familiarise with KickSat circuit design, noting circuit  elements that can be reused 
