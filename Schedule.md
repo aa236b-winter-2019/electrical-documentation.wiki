@@ -19,7 +19,18 @@
 ### Week 4 
 * Complete Schematic design for side panels and begin PCB layout 
 * Continue Schematic deign for motherboard
-* Collaborate with software team to develop test modules for side panel board and mother boards  
+* Collaborate with software team to develop test modules for side panel board and mother boards
+
+### Week 5
+* Complete motherboard schematic design and begin PCB layout
+* Complete solar panel PCB layout
+* Order all electrical components
+* Send solar panel board gerber files to manufacturer
+* Continue working with software on test module development
+
+### Week 6
+* Complete motherboard PCB layout
+* Send motherboard gerber file to 
 
 ## Major Risks to Schedule
 
