@@ -11,6 +11,7 @@
 * Identify major hardware components required to meet design specifications
 * Develop a power budget given power consumption and generation of each major hardware component  
 * Familiarise with KickSat circuit design, noting circuit  elements that can be reused 
+* Gain access to Lab64 for those who haven't
 
 ### Week 3 
 * Begin electrical schematic design for motherboard and side panels 
@@ -19,14 +20,14 @@
 ### Week 4 
 * Complete Schematic design for side panels and begin PCB layout 
 * Continue Schematic deign for motherboard
-* Collaborate with software team to develop test modules for side panel board and mother boards
+* Collaborate with software team to develop Functional Performance Tests (FPTs)
 
 ### Week 5
 * Complete motherboard schematic design and begin PCB layout
 * Complete solar panel PCB layout
 * Order all electrical components
 * Send solar panel board gerber files to manufacturer
-* Continue working with software on test module development
+* Continue working with software on FPTs
 
 ### Week 6
 * Complete motherboard PCB layout
