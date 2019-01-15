@@ -21,7 +21,7 @@
 * Spectrum Analyzer <sup>1</sup>
 * Signal Generator <sup>1</sup>
 * Sun Lamp<sup>3</sup>
-* Software Defined Radio (SDR)<sup>2</sup>
+* Software Defined Radio (RTL-SDR)<sup>2</sup>
 * Hall Effect Sensor<sup>3</sup>
 
 1.  Lab64 
