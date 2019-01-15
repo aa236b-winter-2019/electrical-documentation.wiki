@@ -12,6 +12,7 @@
 * Develop a power budget given power consumption and generation of each major hardware component  
 * Familiarise with KickSat circuit design, noting circuit  elements that can be reused 
 * Gain access to Lab64 for those who haven't
+* Take [tutorials on Eagle](https://learn.sparkfun.com/tutorials/tags/eagle)
 
 ### Week 3 
 * Begin electrical schematic design for motherboard and side panels 
