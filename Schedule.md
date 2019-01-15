@@ -30,7 +30,18 @@
 
 ### Week 6
 * Complete motherboard PCB layout
-* Send motherboard gerber file to 
+* Send motherboard gerber files to manufacturer
+
+### Week 7
+* Populate solar panel boards and perform tests and debugging any faults
+* Update solar panel circuit schematic and PCB layout if necessary
+
+### Week 8
+* Populate motherboard and perform testing and debugging
+* Update motherboard circuit schematic and PCB layout if necessary
+
+### Week 9
+* Lag time in case a reprint is required
 
 ## Major Risks to Schedule
 
