@@ -1,6 +1,6 @@
 ## Flight Software / ADCS
 ### ARM (Flight Computer)
-* Main program: main flight software housed on this microcontroller & will need to communicate with, and monitor status of, various subsystems and spacecraft properties (temperature, deployment mechanisms, TT&C, power generation, payload).
+* Main program: Main flight software housed on this microcontroller. Will need to communicate with / monitor status of various subsystems and spacecraft properties (temperature, deployment mechanisms, TT&C, power generation, payload).
 * Reset: microcontroller will need to be connected to watchdog/some form of emergency reset (one internal to software as well as one hardware)
 * Memory: will need to be able to read/write memory (tentatively the memory available in Compute Module 3).
 #### Links to (Tx = ARM transmits to, Rx = ARM receives from):
