@@ -4,4 +4,3 @@
 * look on ixys for solar panels
 * Get access to Lab64
 * Arduino breakouts and sensor breakouts
-* Functional Performance Test (FPT)
