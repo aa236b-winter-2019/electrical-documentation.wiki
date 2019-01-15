@@ -18,6 +18,7 @@
 ### Week 3 
 * Begin electrical schematic design for motherboard and side panels 
 * Test solar panels to identify best performance and sort 
+* Verify hardware on NASA Gassing website
 
 ### Week 4 
 * Complete Schematic design for side panels and begin PCB layout 
