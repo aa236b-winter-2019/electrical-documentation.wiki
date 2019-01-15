@@ -10,6 +10,7 @@
 ### Week 2  
 * Identify major hardware components required to meet design specifications
 * Develop a power budget given power consumption and generation of each major hardware component  
+* Produce a high-level block diagram
 * Familiarise with KickSat circuit design, noting circuit  elements that can be reused 
 * Gain access to Lab64 for those who haven't
 * Take [tutorials on Eagle](https://learn.sparkfun.com/tutorials/tags/eagle)
