@@ -18,6 +18,7 @@
 **Meeting with Manchester**
 * ARM microcontroller SAMD (same as arduino and other dev boards)
 * If watchdog timer counts down without being reset, it resets the ARM
+  * want the SAMD off the Adafruit Feather M4 express (the flash chip and the microprocessor)
   * worth having removable jumper on one line for debug purposes
 * IMU has mag, gyro, uses interface called I-squared-C
   * Jumpers are set up on pins that are configurable
