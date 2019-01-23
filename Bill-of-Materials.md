@@ -1,5 +1,5 @@
-##MCU
+## MCU
 ATSAMD51
-##Regulators
+## Regulators
  - 5V Regulator OKL-T/3-W12N-c
  - 
