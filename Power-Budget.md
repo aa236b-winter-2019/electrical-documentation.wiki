@@ -9,6 +9,8 @@
 
 * [ARM](http://ww1.microchip.com/downloads/en/DeviceDoc/60001507C.pdf): Based on BoM Item.
 
+* [IMU](https://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf): Based on BoM Item.
+
 
 
 
