@@ -3,4 +3,7 @@
 
 * [Nooelec SDR](https://github.com/aa236b-winter-2019/payload-documentation/blob/master/References/e4000_datasheet.pdf): Current document available on Payload team.
 
+* [GPS Patch Antenna](https://cdn.taoglas.com/datasheets/AP.12B.07.0046A.pdf): Found on Payload Slack.
+
+
 
