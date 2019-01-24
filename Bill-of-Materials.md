@@ -7,7 +7,7 @@
 ## Regulators
  - 5V Regulator OKL-T/3-W12N-c
  - 3V3 Regulator TPS54226PWPR14
- - 
+
 ## Battery
  - Holder BK-18650-PC8-ND
 
