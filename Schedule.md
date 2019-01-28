@@ -21,13 +21,12 @@
 * Verify hardware on NASA Gassing website
 
 ### Week 4 
-* Complete Schematic design for side panels and begin PCB layout 
-* Continue Schematic deign for motherboard
+* Complete PCB layout for side panel board and send gerber files to manufacturer
+* Complete motherboard schematic design and begin PCB layout
 * Collaborate with software team to develop Functional Performance Tests (FPTs)
 
 ### Week 5
-* Complete motherboard schematic design and begin PCB layout
-* Complete solar panel PCB layout
+* Complete remaining solar panel PCB layouts
 * Order all electrical components
 * Send solar panel board gerber files to manufacturer
 * Continue working with software on FPTs
