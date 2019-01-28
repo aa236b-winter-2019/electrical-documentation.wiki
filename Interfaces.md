@@ -38,7 +38,7 @@
 * Power: Powered by batteries, turned on/off via switch?
 * Downlink: Use SDR for data downlink? 
 #### Links to:
-1. Compute Module 3 (Tx, Rx)
+1. Raspberry Pi Zero (3) (5V PWR (controllable by MCU, 3.3V PWR, UART TX + RX, GPIO Enable)
 2. Antenna (Tx?, Rx) - Tx only if using SDR to downlink.
 3. Batteries (Power) - Powered by batteries directly due to power requirement. Power switch required?
 
