@@ -38,5 +38,18 @@ D1, D2 - 5A, 40V Schottky Diode - [RBR5LAM40ATFTR](https://www.mouser.com/Produc
 
 D3 - 1A, 30V Schottky Diode - [DFLS130L-7](https://www.mouser.com/ProductDetail/Diodes-Incorporated/DFLS130L-7?qs=JV7lzlMm3yLedTETABmZ1A%3D%3D&gclid=CjwKCAiAv9riBRANEiwA9Dqv1U3BTQPY_tgJHgAtwbkbL9BZcd1ZtAzjx58soxVdVsRsEwfAwhkPCxoCzV4QAvD_BwE) Package: POWERDI-123 
 
-## Battery
- - Holder BK-18650-PC8-ND
+## Connectors
+
+J1 - microSD Holder - [5031821852](https://www.digikey.com/product-detail/en/molex-llc/5031821852/WM12834CT-ND/5823232?WT.z_cid=ref_snapeda&utm_source=snapeda&utm_medium=aggregator&utm_campaign=buynow) 
+
+J2 - micro USB Connector - [10118194-0001LF](https://www.digikey.com/product-detail/en/amphenol-icc-fci/10118194-0001LF/609-4618-1-ND/2785382?utm_adgroup=Connectors%20&%20Interconnects)
+
+J3 - DC Barrel Jack - [PRT-00119](https://www.mouser.com/ProductDetail/SparkFun-Electronics/PRT-00119/?qs=WyAARYrbSnbnQpS9xf%252bx5A%3d%3d&gclid=CjwKCAiAv9riBRANEiwA9Dqv1bZpPBG1sqqEwVjPFKx9jxH9Iy5eiCKOifHf-wmxNbb1iiibD4kuZRoC8XUQAvD_BwE)
+
+J4 - SMA RF Connector - [ACX1230-ND](https://www.digikey.com/product-detail/en/amphenol-rf-division/132134/ACX1230-ND/1011907)
+
+J5 - Battery Holder - [BK-18650-PC8](https://www.digikey.com/product-detail/en/mpd-memory-protection-devices/BK-18650-PC8/BK-18650-PC8-ND/2330515?utm_adgroup=Battery%20Products&slid=&gclid=CjwKCAiAv9riBRANEiwA9Dqv1ftS1ZkedsvRQHj0cO5Rel1NNbhnYHVK6ARKYPnUpCTeIUbZTRnjMRoCKk0QAvD_BwE)
+
+J6, J7, J8, J9, J10, J11, J12, J13 - 2x3 Male Header Vertical 2.54mm pitch - [M20-9980345](https://www.mouser.com/ProductDetail/Harwin/M20-9980345?qs=sGAEpiMZZMs%252bGHln7q6pmzlZUuX%2f53qj9rI1PaJtFxU%3d)
+
+
