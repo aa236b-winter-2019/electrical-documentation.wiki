@@ -29,8 +29,14 @@ Q5, Q6, Q7 - P-Channel MOSFET - [IRF9310TRPBF](https://www.digikey.com/product-d
 
 Q8 - NPN BJT = [BC846](https://www.digikey.com/product-detail/en/nexperia-usa-inc/BC846215/1727-4851-1-ND/2531351) Package: SOT23-3
 
-## MCU
- - 32.768 KHz Osc[[Link](https://www.digikey.com/product-detail/en/ecs-inc/ECS-327ATQMV-AS-TR/XC2826CT-ND/9385280)]
+## Crystal Oscillators
+X1 - [32.768 KHz Oscillator](https://www.digikey.com/product-detail/en/ecs-inc/ECS-327ATQMV-AS-TR/XC2826CT-ND/9385280) Package: 4-SMD 3.2mm x 2.5mm
+
+## Diodes
+
+D1, D2 - 5A, 40V Schottky Diode - [RBR5LAM40ATFTR](https://www.mouser.com/ProductDetail/ROHM-Semiconductor/RBR5LAM40ATFTR?qs=sGAEpiMZZMtQ8nqTKtFS%2fBUuz6Zx2fl0ashv0jLiOoi%2fVSXLCURt5g%3d%3d) Package: SOD-128
+
+D3 - 1A, 30V Schottky Diode - [DFLS130L-7](https://www.mouser.com/ProductDetail/Diodes-Incorporated/DFLS130L-7?qs=JV7lzlMm3yLedTETABmZ1A%3D%3D&gclid=CjwKCAiAv9riBRANEiwA9Dqv1U3BTQPY_tgJHgAtwbkbL9BZcd1ZtAzjx58soxVdVsRsEwfAwhkPCxoCzV4QAvD_BwE) Package: POWERDI-123 
 
 ## Battery
  - Holder BK-18650-PC8-ND
