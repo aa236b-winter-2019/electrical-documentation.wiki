@@ -22,7 +22,6 @@ U10 - 2MB Serial Flash - [M25P16-VMN6TP](https://www.digikey.com/product-detail/
 U11, U12 - H-Bridge Driver - [DRV8848PWP](https://www.digikey.com/product-detail/en/texas-instruments/DRV8848PWP/296-38514-5-ND/5029929) Package: 16 HTSSOP
 
 ## MCU
- - ATSAMD51J19A - AUT
  - 32.768 KHz Osc[[Link](https://www.digikey.com/product-detail/en/ecs-inc/ECS-327ATQMV-AS-TR/XC2826CT-ND/9385280)]
 
 ## Battery
