@@ -5,21 +5,29 @@ U2 - Battery Charging Circuit - [LTC4121EUD#PBF](https://www.mouser.com/ProductD
 
 U3 - IMU - [LSM9DS1TR](https://www.digikey.com/product-detail/en/stmicroelectronics/LSM9DS1TR/497-14946-2-ND/4988083) Package: 24 LGA
 
-U4 - Dry Contact Relay - [PE014006](https://www.digikey.com/products/en?keywords=pe014006) Package: Through Hole, see datasheet
+U4 - Current Sense Amplifier - [MAX4372TEUK+TTR-ND](https://www.digikey.com/product-detail/en/maxim-integrated/MAX4372TEUK-T/MAX4372TEUK-TTR-ND/947998) Package: SOT23-5
 
-U5 - Current Sense Amplifier - [MAX4372TEUK+TTR-ND](https://www.digikey.com/product-detail/en/maxim-integrated/MAX4372TEUK-T/MAX4372TEUK-TTR-ND/947998) Package: SOT23-5
+U5 - Radio Module - [RFM23BP-433S2](https://www.tme.eu/en/details/rfm23bp-433-s2/rf-modules/hope-microelectronics/rfm23bp-433s2/) Package: SMD Module see datasheet
 
-U6 - Radio Module - [RFM23BP-433S2](https://www.tme.eu/en/details/rfm23bp-433-s2/rf-modules/hope-microelectronics/rfm23bp-433s2/) Package: SMD Module see datasheet
+U6 - 3.3V Regulator - [TPS54226PWPR](https://www.digikey.com/product-detail/en/texas-instruments/TPS54226PWPR/296-25332-1-ND/2181224) PAckage: 14 HTSSOP
 
-U7 - 3.3V Regulator - [TPS54226PWPR](https://www.digikey.com/product-detail/en/texas-instruments/TPS54226PWPR/296-25332-1-ND/2181224) PAckage: 14 HTSSOP
+U7 - MCU - [ATSAMD51J19A-AUTCT-ND](https://www.digikey.com/product-detail/en/microchip-technology/ATSAMD51J19A-AUT/ATSAMD51J19A-AUTCT-ND/7390180) Package: 64 TQFP
 
-U8 - MCU - [ATSAMD51J19A-AUTCT-ND](https://www.digikey.com/product-detail/en/microchip-technology/ATSAMD51J19A-AUT/ATSAMD51J19A-AUTCT-ND/7390180) Package: 64 TQFP
+U8 - 5V Regulator - [OKL-T/3-W12P-C](https://www.digikey.com/product-detail/en/murata-power-solutions-inc/OKL-T-3-W12P-C/811-2709-1-ND/3438604?utm_adgroup=Converters&slid=&gclid=CjwKCAiAv9riBRANEiwA9Dqv1VDB7RMhuqvErh2pT_Oln94WwlYCXdZU2CGsG2M2lW842OwO4CUcThoCuvAQAvD_BwE) Package: SMD see datasheet
 
-U9 - 5V Regulator - [OKL-T/3-W12P-C](https://www.digikey.com/product-detail/en/murata-power-solutions-inc/OKL-T-3-W12P-C/811-2709-1-ND/3438604?utm_adgroup=Converters&slid=&gclid=CjwKCAiAv9riBRANEiwA9Dqv1VDB7RMhuqvErh2pT_Oln94WwlYCXdZU2CGsG2M2lW842OwO4CUcThoCuvAQAvD_BwE) Package: SMD see datasheet
+U9 - 2MB Serial Flash - [M25P16-VMN6TP](https://www.digikey.com/product-detail/en/micron-technology-inc/M25P16-VMN6TP-TR/M25P16-VMN6TPCT-ND/1889049) Package: 8-SOIC 150mil
 
-U10 - 2MB Serial Flash - [M25P16-VMN6TP](https://www.digikey.com/product-detail/en/micron-technology-inc/M25P16-VMN6TP-TR/M25P16-VMN6TPCT-ND/1889049) Package: 8-SOIC 150mil
+U10, U11 - H-Bridge Driver - [DRV8848PWP](https://www.digikey.com/product-detail/en/texas-instruments/DRV8848PWP/296-38514-5-ND/5029929) Package: 16 HTSSOP
 
-U11, U12 - H-Bridge Driver - [DRV8848PWP](https://www.digikey.com/product-detail/en/texas-instruments/DRV8848PWP/296-38514-5-ND/5029929) Package: 16 HTSSOP
+## Relays
+K1 - Dry Contact Relay - [PE014006](https://www.digikey.com/products/en?keywords=pe014006) Package: Through Hole, see datasheet
+
+## Transistors
+Q1, Q2, Q3, Q4 - N-Channel MOSFET - [IRLML2803TR](https://www.digikey.com/product-detail/en/infineon-technologies/IRLML2803TR/IRLML2803CT-ND/354727?utm_adgroup=Semiconductor%20Modules&slid=&gclid=CjwKCAiAv9riBRANEiwA9Dqv1dEeynYGSZ1Z-8vVvoxYSLaO6JjboIfXfgzu60ACLyAF1VSy52zfGxoCpNQQAvD_BwE) Package: SOT-23
+
+Q5, Q6, Q7 - P-Channel MOSFET - [IRF9310TRPBF](https://www.digikey.com/product-detail/en/infineon-technologies/IRF9310TRPBF/IRF9310TRPBFCT-ND/2202235) Package: 8-SOIC
+
+Q8 - NPN BJT = [BC846](https://www.digikey.com/product-detail/en/nexperia-usa-inc/BC846215/1727-4851-1-ND/2531351) Package: SOT23-3
 
 ## MCU
  - 32.768 KHz Osc[[Link](https://www.digikey.com/product-detail/en/ecs-inc/ECS-327ATQMV-AS-TR/XC2826CT-ND/9385280)]
