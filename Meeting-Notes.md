@@ -1,5 +1,3 @@
-**February 4th**
-
 
 **January 10th**  
 1) Things to ask payload:   
