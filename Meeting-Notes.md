@@ -1,3 +1,6 @@
+**February 4th**
+
+
 **January 10th**  
 1) Things to ask payload:   
 1.1)What kind of processing are we planning on doing for the SDR   
