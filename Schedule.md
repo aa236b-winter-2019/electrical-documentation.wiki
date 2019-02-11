@@ -34,12 +34,16 @@
 * Send motherboard gerber files to manufacturer
 
 ### Week 6
-* Populate first solar panel board and perform tests and debugging any faults
-* Update solar panel circuit schematic and PCB layout if necessary
+* Order all components for Motherboard + Side panels
+* Order Motherboard PCB
+* Order Solar Panel X and Y panels
+* Create FPTs for MB testing
 
 ### Week 7
 * Populate motherboard and perform testing and debugging
 * Update motherboard circuit schematic and PCB layout if necessary
+* Populate and test Solar panel X and Y boards
+* Complete Z Panel design and send away for fabrication
 
 ### Weeks 8 + 9
 * Lag time in case a reprint is required
