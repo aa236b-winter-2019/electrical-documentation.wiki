@@ -22,6 +22,9 @@ The current motherboard BOM is found in this repository here. This includes enou
 ### Solar Panel Components
 The only components required for the solar panels are large and small solar cells and protection diodes. These diodes are the same as D3 in the motherboard BOM.
 
+### Antenna Construction + Installation
+Our Antennas are V-Dipoles constructed from spring steel Tape Measure tape. Our Frequency of operation is 435MHz so each antenna element should be ~6.5 inches. Cut each element to be slightly longer than that to have the ability trim it later. On one end of the element punch a hole so that the it can be attached to the Z solar panel board. Using a dremel remover the plastic coating where the element will attach to the PCB. Place Solder paste on the pads and them bolt on each element before reflowing with a heat gun. After installing check the impedance/return loss [S11] of the antenna. 
+
 ### Loading the bootloader
 
 The boot loader for the motherboard micro controller is found in the Flightboards repository [here](https://github.com/aa236b-winter-2019/electrical-documentation/blob/master/Firmware/bootloader-feather_m4-v2.0.0-adafruit.9.bin). This can be loaded onto the ATSAMD51 micro controller via a JTAG programmer using [Atmel Studio](https://www.microchip.com/mplab/avr-support/atmel-studio-7).
