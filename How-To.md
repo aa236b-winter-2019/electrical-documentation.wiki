@@ -24,7 +24,10 @@ The only components required for the solar panels are large and small solar cell
 
 ### Loading the bootloader
 
-The boot loader for the motherboard micro controller is found in the Flightboards repository here. This can be loaded onto the ATSAMD51 micro controller via JTAG using Atmel Studio...
+The boot loader for the motherboard micro controller is found in the Flightboards repository [here](https://github.com/aa236b-winter-2019/electrical-documentation/blob/master/Firmware/bootloader-feather_m4-v2.0.0-adafruit.9.bin). This can be loaded onto the ATSAMD51 micro controller via a JTAG programmer using [Atmel Studio](https://www.microchip.com/mplab/avr-support/atmel-studio-7).
+
+Once you have downloaded Atmel Studio connect the board to the JTAG programmer (SWD). (Note: The board must be powered externally as the JTAG does not provide power). At this point you should be able to Open Atmel Studio and go to Tools->Device Programming (Ctrl+Shift+P) and have the JTAG appear under tools. Select ATSAMD51J19 under Device nad if the processor is running you should be able to read the device signature, if this fails check that the SAMD51 IC is properly soldered/powered. To load the bootloader you first have to go to the Memories Menu under Tool Information. Next Erase the Chip using the "Erase now" option. Once this is done use the previously mentioned Bootlader binary (.bin) under the "Flash" Menu" and hit Program. You will be told if the device was properly flashed. 
+
 
 Once the boot loader is loaded, the board should be placed into boot mode by double clicking the Reset button. When this is done successfully, a USB drive should pop up called FEATHERBOOT. This indicates the micro controller is ready to be flashed with a program.
 
@@ -32,10 +35,13 @@ Once the boot loader is loaded, the board should be placed into boot mode by dou
 
 To program using Arduino IDE, download the latest Arduino version and follow the instructions here to add the Adafruit boards to the Board Manager. Once this is done successfully, Arduino IDE should recognise the motherboard as the ATSAMD51 board.
 
-An altered variant.cpp file (found here) was developed to correctly map pins of the ATSAMD51 microcontroller to the pins used by the board manager. Replace the existing variant.cpp file with this file. The directory for the variant.cpp file is below
+An altered variant.cpp file (found [here](https://github.com/aa236b-winter-2019/electrical-documentation/blob/master/Firmware/variant.cpp)) was developed to correctly map pins of the ATSAMD51 microcontroller to the pins used by the board manager. Replace the existing variant.cpp file with this file. The directory for the variant.cpp file is below
+
 Ubuntu:
 ~/.arduino15/...
+
 Windows:
+C:\Users\[YourNameHere]\AppData\Local\Arduino15\packages\adafruit\hardware\samd\1.2.9\variants\feather_m4\
 
 
 A library for PandaSat can be found here in the Flightboards repository which includes a header file that names all useful pins of the micro controller on the motherboard. This should be included in any Arduino example code. A select few examples can be found here.
