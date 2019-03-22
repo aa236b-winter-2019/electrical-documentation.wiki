@@ -9,26 +9,24 @@
 * 3-Axis Gyro
 * 3-Axis magnetometer
 * 2 Burn Wire Circuits
-* 3 H-Bridge ICs
+* 2 H-Bridge ICs
 * Radio - 70 cm Band @ 500 mW
 * Charging and programming interface
 * Power and data [UART] interface to payload
 * GPS
 
-#####  Sides A:
+#####  Sides X:
 * Solar panels
 * Magnetorquer
-* GPS Antenna
+* Charging slot
 
-#####  Sides B:
+#####  Sides Y:
 * Solar panels
+* GPS Antenna slot
 * Magnetorquer
 
-#####  Bottom:
+#####  Sides Z:
 * Solar panels
 * Magnetorquer
 * Payload/T&C Antenna
-##### Top:
-* Solar panels
-* Magnetorquer
-* Other Payload/T&C Antenna
+* Burn wire circuit
