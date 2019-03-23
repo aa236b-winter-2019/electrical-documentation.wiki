@@ -52,8 +52,4 @@ A library for PandaSat can be found here in the Flightboards repository which in
 With all of the above completed, Arduino code can be flashed onto the motherboard using Arduino IDE.
 
 ### Programming with Circuit Python
-
-
-
-
-
+General instructions for installing circuit python can be found [here](https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython). However, instead of using the firmware provided by Adafruit, use the file provided [here](https://github.com/aa236b-winter-2019/FlightBoards/tree/master/Test_Code/Bootloader). Once installed, the board should show up on the computer as a drive called "CIRCUITPY" and can be programmed using the instructions provided [here](https://learn.adafruit.com/welcome-to-circuitpython/creating-and-editing-code). Some example CircuitPython programs for the PandaSat board can be found [here](https://github.com/aa236b-winter-2019/FlightBoards/tree/master/Test_Code/CircuitPython). In order to use the IMU, also copy the "lib" folder from the linked directory to the CircuitPython drive to install the required libraries. 
