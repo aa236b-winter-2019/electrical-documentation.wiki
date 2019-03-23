@@ -5,7 +5,7 @@ These can be edited using EagleCAD, which can be downloaded [here](https://www.a
 
 ### Ordering Flightboards
 Before Flightboards are ordered, design rule checks should be performed. This is done by navigating to Tools>DRC.. in EagleCAD. 
-When the flightboard passes all Design Rule checks, generate gerber files by navigating to File>Generate CAM data. The current gerber files can be found in the Flightboards repository here.
+When the flightboard passes all Design Rule checks, generate gerber files by navigating to File>Generate CAM data. The current gerber files can be found in the Flightboards repository, with the [motherboard gerbers here](https://github.com/aa236b-winter-2019/FlightBoards/tree/master/Motherboard/Gerbers) and the [solar panel gerbers here](https://github.com/aa236b-winter-2019/FlightBoards/tree/master/Solar%20Panel/gerbers).
 The gerber files can then be verified using an online gerber viewer here.
 To ensure the design adheres to the manufacturer’s tolerances, upload the zipped gerber files to Bay Area Circuit’s instant DFM site found here.
 The motherboard can be ordered using Bay Area Circuits student special, but Bay Area circuits will not manufacture board designs that include interior cutouts. As such, a Chinese manufacturer is used for the solar panel board designs.
