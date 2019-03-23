@@ -46,7 +46,7 @@ Windows:
 C:\Users\[YourNameHere]\AppData\Local\Arduino15\packages\adafruit\hardware\samd\1.2.9\variants\feather_m4\
 
 
-A library for PandaSat can be found here in the Flightboards repository which includes a header file that names all useful pins of the micro controller on the motherboard. This should be included in any Arduino example code. A select few examples can be found here.
+A library for PandaSat can be found [here](https://github.com/aa236b-winter-2019/electrical-documentation/tree/master/Panda%20Code/libraries/Panda) in the Flightboards repository which includes a header file that names all useful pins of the micro controller on the motherboard. This should be included in any Arduino example code. A select few examples can be found [here](https://github.com/aa236b-winter-2019/electrical-documentation/tree/master/Panda%20Code).
 
 With all of the above completed, Arduino code can be flashed onto the motherboard using Arduino IDE.
 
