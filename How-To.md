@@ -1,7 +1,7 @@
 
 ### Editing Flightboards
-All CAD files for the Flightboards can be found here at the Flightboards repository.
-These can be edited using EagleCAD, which can be downloaded here.
+All CAD files for the Flightboards can be found [here](https://github.com/aa236b-winter-2019/FlightBoards) at the Flightboards repository.
+These can be edited using EagleCAD, which can be downloaded [here](https://www.autodesk.com/education/free-software/eagle).
 
 ### Ordering Flightboards
 Before Flightboards are ordered, design rule checks should be performed. This is done by navigating to Tools>DRC.. in EagleCAD. 
